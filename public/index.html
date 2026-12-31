@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nana Knits</title>
+<meta name="description" content="An AI grandmother whose entire memory of you is one hideous holiday sweater.">
+<meta property="og:title" content="Nana Knits">
+<meta property="og:description" content="An AI grandmother who cannot keep a diary. Everything she knows about you is knitted into one hideous sweater. Pull a row and she forgets.">
+<meta property="og:image" content="https://nana-knits-cauxo.sprites.app/og.jpg">
+<meta property="og:url" content="https://nana-knits-cauxo.sprites.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="garland" aria-hidden="true"></div>
+<header>
+  <h1>Nana Knits</h1>
+  <p>She remembers you the only way she knows how: one ugly row at a time.</p>
+</header>
+
+<main>
+  <section class="talk" aria-label="Talk to Nana">
+    <div class="chair">
+      <svg class="nana" viewBox="0 0 200 190" role="img" aria-label="Nana in her armchair, knitting">
+        <path d="M18 190V96c0-40 34-62 82-62s82 22 82 62v94z" fill="#7d2b3a"/>
+        <path d="M18 190v-62c0-12 24-12 24 0v62zM158 190v-62c0-12 24-12 24 0v62z" fill="#96384a"/>
+        <g fill="#5e1d2a"><circle cx="62" cy="62" r="3"/><circle cx="100" cy="48" r="3"/><circle cx="138" cy="62" r="3"/></g>
+        <path d="M52 190c0-46 18-66 48-66s48 20 48 66z" fill="#2f7f5b"/>
+        <path d="M54 166h92M52 180h96" stroke="#ffd23f" stroke-width="5" stroke-dasharray="6 6"/>
+        <circle cx="100" cy="36" r="17" fill="#d9d9e2"/>
+        <circle cx="100" cy="82" r="38" fill="#e4e4ec"/>
+        <circle cx="100" cy="90" r="31" fill="#f3c9a5"/>
+        <path d="M70 80c6-22 54-22 60 0-14-10-46-10-60 0z" fill="#e4e4ec"/>
+        <circle cx="81" cy="101" r="6" fill="#ee9d8c"/><circle cx="119" cy="101" r="6" fill="#ee9d8c"/>
+        <g class="eyes" fill="#3b2a22"><circle cx="88" cy="91" r="3.2"/><circle cx="112" cy="91" r="3.2"/></g>
+        <g fill="none" stroke="#b3122d" stroke-width="3"><circle cx="88" cy="91" r="10"/><circle cx="112" cy="91" r="10"/><path d="M98 90h4"/></g>
+        <path class="mouth" d="M91 108c4 5 14 5 18 0" fill="none" stroke="#8c3b32" stroke-width="3" stroke-linecap="round"/>
+        <g class="wool"><path d="M72 160h56v18H72z" fill="#ff5fa2"/><path d="M72 166h56M72 172h56" stroke="#fff04d" stroke-width="3" stroke-dasharray="4 4"/></g>
+        <g class="needle a"><path d="M66 176l52-34" stroke="#e2b268" stroke-width="4" stroke-linecap="round"/><circle cx="66" cy="176" r="5" fill="#ffd23f"/></g>
+        <g class="needle b"><path d="M134 176l-52-34" stroke="#e2b268" stroke-width="4" stroke-linecap="round"/><circle cx="134" cy="176" r="5" fill="#ffd23f"/></g>
+        <circle cx="68" cy="160" r="9" fill="#f3c9a5"/><circle cx="132" cy="160" r="9" fill="#f3c9a5"/>
+      </svg>
+      <div class="bubble" id="bubble" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="starters" id="starters">
+      <button type="button">I work nights and eat instant noodles for breakfast</button>
+      <button type="button">My cat Biscuit hates my new boyfriend</button>
+      <button type="button">Remind me to call my mum in 2 minutes</button>
+    </div>
+
+    <form id="form" autocomplete="off">
+      <label class="hide" for="say">Say something to Nana</label>
+      <textarea id="say" rows="1" maxlength="1200" placeholder="Tell Nana something about you"></textarea>
+      <button id="send">Tell her</button>
+    </form>
+
+    <div class="nags" id="nags" hidden></div>
+
+    <details class="log"><summary>What we said</summary><div id="log"></div></details>
+  </section>
+
+  <section class="sweater" aria-label="Your sweater">
+    <div class="tag" id="tag"></div>
+    <div class="note" id="note" hidden></div>
+    <div class="hanger">
+      <canvas id="loom" role="img" aria-label="Your sweater"></canvas>
+      <canvas id="bulbs" aria-hidden="true"></canvas>
+      <div class="pick" id="pick" hidden></div>
+    </div>
+    <div class="tools">
+      <button type="button" id="save">Save as picture</button>
+      <button type="button" id="sample">Show a finished one</button>
+      <button type="button" id="bells" aria-pressed="false">Bells off</button>
+    </div>
+    <h2>What Nana knows</h2>
+    <ol id="rows"></ol>
+  </section>
+</main>
+
+<footer>
+  <p>Nana is an AI. Your sweater belongs to this browser. Pull a row and that memory is deleted from her disk. She thinks with free AI models whose providers may keep what they are sent, so no secrets, dear.</p>
+  <button type="button" id="burn">Unravel everything</button>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

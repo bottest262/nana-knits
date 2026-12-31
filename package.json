@@ -1,0 +1,9 @@
+{
+  "name": "nana-knits",
+  "version": "1.0.0",
+  "description": "A personal agent whose long-term memory is an ugly sweater. Runs on a Fly.io Sprite.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/server.js", "test": "node --test" }
+}
